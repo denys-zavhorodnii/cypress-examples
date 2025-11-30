@@ -1,4 +1,4 @@
-describe('KSE Website Search with Screenshot', () => {
+describe('KSE Website Search with Screenshot and Regression', () => {
   it('should open KSE website, click search icon, input text and compare screenshot', () => {
     cy.visit('https://kse.ua')
     
