@@ -5,7 +5,9 @@
   "main": "index.js",
   "scripts": {
     "cypress:open": "cypress open",
-    "cypress:run": "cypress run"
+    "cypress:run": "cypress run",
+    "cypress:baseline": "VISUAL_REGRESSION_TYPE=base cypress run",
+    "cypress:regression": "cypress run"
   },
   "keywords": [
     "cypress",
