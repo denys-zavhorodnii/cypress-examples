@@ -1,6 +1,8 @@
 node_modules/
 cypress/videos/
 cypress/screenshots/
+cypress/snapshots/actual/
+cypress/snapshots/diff/
 .nyc_output/
 coverage/
 .DS_Store
